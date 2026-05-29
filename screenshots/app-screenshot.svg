@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#120d23"/>
+      <stop offset="100%" stop-color="#23174f"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#28294c"/>
+      <stop offset="100%" stop-color="#1a1832"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" rx="32" fill="url(#bg)" />
+  <rect x="80" y="60" width="1040" height="560" rx="28" fill="url(#panel)" stroke="#6d6cff" stroke-width="4" />
+  <rect x="108" y="110" width="334" height="120" rx="18" fill="#17172b" />
+  <rect x="108" y="250" width="334" height="300" rx="18" fill="#17172b" />
+  <rect x="500" y="110" width="628" height="440" rx="24" fill="#0d0e1f" />
+  <rect x="520" y="130" width="280" height="100" rx="12" fill="#1c1f39" />
+  <rect x="820" y="130" width="280" height="100" rx="12" fill="#1c1f39" />
+  <rect x="520" y="260" width="520" height="220" rx="16" fill="#23244e" />
+  <g fill="#6d6cff" opacity="0.9">
+    <rect x="540" y="280" width="120" height="120" rx="8" />
+    <rect x="680" y="280" width="120" height="120" rx="8" />
+    <rect x="820" y="280" width="120" height="120" rx="8" />
+    <rect x="540" y="420" width="420" height="18" rx="9" />
+    <rect x="540" y="452" width="300" height="18" rx="9" />
+  </g>
+  <text x="125" y="95" fill="#f2f2ff" font-family="Inter, sans-serif" font-size="28" font-weight="700">Infuriates App Preview</text>
+  <text x="125" y="240" fill="#c8c8ff" font-family="Inter, sans-serif" font-size="18">Preset gallery · zoom controls · custom image upload</text>
+  <text x="510" y="170" fill="#c8c8ff" font-family="Inter, sans-serif" font-size="18">Interactive mosaic canvas</text>
+  <text x="512" y="380" fill="#8b8cff" font-family="Inter, sans-serif" font-size="16">Deep zoom, filter toggles, and design preview.</text>
+  <circle cx="540" cy="330" r="38" fill="#4f4af5" opacity="0.3" />
+  <circle cx="700" cy="330" r="28" fill="#7f77ff" opacity="0.35" />
+  <circle cx="860" cy="330" r="18" fill="#c2bfff" opacity="0.4" />
+</svg>

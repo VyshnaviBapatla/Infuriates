@@ -1,0 +1,6 @@
+{
+  "name": "Infuriates",
+  "description": "An interactive digital art showcase to explore infinite mosaics, deep-zoom sub-tiles, and procedural patterns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
